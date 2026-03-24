@@ -1,0 +1,11 @@
+drop table if exists clientes;
+create table clientes (
+  id integer primary key, 
+  nome text, 
+  idade integer 
+  );
+  insert into clientes (nome, idade) values ('Ana', 20);
+  insert into clientes (nome, idade) values ('João', 17);
+  insert into clientes (nome, idade) values ('Maria', 25);
+ select * from clientes;
+ select * from clientes where idade >18; 
